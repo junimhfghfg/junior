@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>junior</title>
+  <meta name="description" content="perfil de junior" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖤</text></svg>" />
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ===== MÚSICA — autoplay ao entrar ===== -->
+  <!-- loop removido — o JS reinicia do ponto 2:36 via evento 'ended' -->
+  <audio id="bg-music">
+    <source src="assets/audio/music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Vídeo de fundo (sem áudio) -->
+  <video id="bg-video" autoplay loop muted playsinline>
+    <source src="video/vidssave.com Travis Scott - goosebumps (Official Video) ft. Kendrick Lamar 1080P.mp4" type="video/mp4" />
+  </video>
+
+  <!-- Canvas de partículas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Overlay gradiente de fundo -->
+  <div class="bg-overlay"></div>
+
+  <!-- ===== CONTAINER PRINCIPAL ===== -->
+  <div class="container" id="main-container">
+    <div class="profile-card">
+
+      <!-- BANNER -->
+      <div class="banner">
+        <div class="banner-glow"></div>
+        <img
+          src="assets/img/banner.gif"
+          alt="banner"
+          class="banner-img"
+          onerror="this.style.display='none'"
+        />
+      </div>
+
+      <!-- AVATAR -->
+      <div class="avatar-wrapper">
+        <div class="avatar-ring"></div>
+        <img
+          src="assets/img/avatar.gif"
+          alt="avatar"
+          class="avatar-img"
+          onerror="this.src='https://api.dicebear.com/7.x/bottts/svg?seed=junior&backgroundColor=050508'"
+        />
+        <div class="status-dot"></div>
+      </div>
+
+      <!-- INFO DO PERFIL -->
+      <div class="profile-info">
+        <!-- Nome sem tag @junior abaixo -->
+        <h1 class="username">junior <span class="verified-badge" title="Verificado">✦</span></h1>
+
+        <!-- Badges -->
+        <div class="badges">
+          <span class="badge badge-owner">👑 Owner</span>
+          <span class="badge badge-dev">💻 Dev</span>
+          <span class="badge badge-premium">⭐ Premium</span>
+          <span class="badge badge-og">🔥 OG</span>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- STATS -->
+      <div class="stats-row">
+        <div class="stat-item">
+          <span class="stat-value" id="view-count">0</span>
+          <span class="stat-label">visitas</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">2026</span>
+          <span class="stat-label">desde</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value" id="online-count">1</span>
+          <span class="stat-label">online</span>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- BOTÕES SOCIAIS — apenas Instagram e WhatsApp -->
+      <div class="social-buttons social-buttons--center">
+        <a href="https://www.instagram.com/juniordeveloperrr?igsi=MTFhZW54dWM4eGdyNA%3D%3D&utm_source=qr" class="social-btn btn-instagram" target="_blank" title="Instagram">
+          <i class="fab fa-instagram"></i><span>Instagram</span>
+        </a>
+        <a href="https://wa.me/5521951002827" class="social-btn btn-whatsapp" target="_blank" title="WhatsApp">
+          <i class="fab fa-whatsapp"></i><span>WhatsApp</span>
+        </a>
+      </div>
+
+      <!-- Espaço inferior -->
+      <div style="height: 20px;"></div>
+
+    </div><!-- /profile-card -->
+
+
+  </div><!-- /main-container -->
+
+  <script src="assets/js/particles.js"></script>
+  <script src="assets/js/effects.js"></script>
+  <script src="assets/js/protect.js"></script>
+
+</body>
+</html>
